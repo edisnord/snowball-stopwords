@@ -11,6 +11,10 @@
  | listed in both spellings (është, eshte). The stemmer folds them, so both
  | spellings get the same stem.
 
+ | Some function words are omitted because they are also a content word or an
+ | abbreviation. They are left below as comments, with the reason. Where only
+ | the spelling without ë is ambiguous, the spelling with ë is still listed.
+
 ai
 ajo
 apo
@@ -30,8 +34,8 @@ atij
 ato
 atyre
 brenda
-buze
-buzë
+ | buze    | buzë without the diacritic
+ | buzë    | at the edge of. Omitted because it is also "lip"
 cdo
 çdo
 cdokush
@@ -72,8 +76,8 @@ duke
 e
 eshte
 është
-gjate
-gjatë
+ | gjate   | gjatë without the diacritic
+ | gjatë   | during, along. Omitted because it is also an adjective, "long, tall"
 gjer
 gjith
 gjitha
@@ -99,7 +103,7 @@ je
 jemi
 jeni
 jo
-jone
+ | jone    | jonë "our" without the diacritic. Omitted because it is also "ions"
 jonë
 ju
 juaj
@@ -108,7 +112,7 @@ ka
 kam
 kane
 kanë
-ke
+ | ke      | you have. Omitted because it is also KE, "European Commission" or "Council of Europe"
 kesaj
 kësaj
 keta
@@ -133,7 +137,7 @@ kunder
 kundër
 kundrejt
 kur
-kurse
+ | kurse   | whereas. Omitted because it is also "courses"
 kush
 ky
 le
@@ -146,7 +150,7 @@ meje
 meqe
 meqë
 mes
-mi
+ | mi      | my (plural). Omitted because it is also "mouse"
 mia
 midis
 mirepo
@@ -154,9 +158,9 @@ mirëpo
 mos
 mua
 na
-nd
-ndaj
-nder
+ | nd      | elided form. Omitted because it is also ND, the Greek party New Democracy
+ | ndaj    | towards. Omitted because it is also "to divide, to share"
+ | nder    | ndër "among" without the diacritic. Omitted because it is also "honour"
 ndër
 ndermjet
 ndërmjet
@@ -168,7 +172,7 @@ ndonje
 ndonjë
 ne
 në
-nen
+ | nen     | nën "under" without the diacritic. Omitted because it is also "article (of a law)"
 nën
 neper
 nëpër
@@ -186,7 +190,7 @@ nje
 një
 njera
 njëra
-njeri
+ | njeri   | njëri "one of them" without the diacritic. Omitted because it is also "person, human"
 njëri
 njerin
 njërin
@@ -219,8 +223,8 @@ prej
 qe
 që
 qysh
-rreth
-rrotull
+ | rreth   | around, about. Omitted because it is also "circle, district"
+ | rrotull | around. Omitted because it is also "wheel, roll"
 saj
 sapo
 se
@@ -247,7 +251,7 @@ tek
 teksa
 tend
 tënd
-tende
+ | tende   | tënde "your" without the diacritic. Omitted because it is also tendë "tent" without the diacritic
 tënde
 tere
 tërë
@@ -280,7 +284,7 @@ tjetrin
 tjetrit
 to
 tona
-tone
+ | tone    | tonë "our" without the diacritic. Omitted because it is also "tones"
 tonë
 tonen
 tonën
